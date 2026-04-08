@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musigire Wycliff</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins',sans-serif;
+        }
+
+        body{
+            background: navy;
+            color: white;
+        }
+
+        nav{
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 50px;
+            position: fixed;
+            width: 100%;
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .logo{
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .logo span{
+            color:  green;
+        }
+
+        .hero{
+            height: 25vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: columns;
+            
+        }
+        .hero h1{
+            font-size: 50px;
+            animation: fadeIn 2s ease;
+        }
+
+        .hero p{
+            margin-top: 10px;
+            color: rgb(204, 204, 204);
+            animation: fadeIn 3s ease;
+        }
+        
+        .btn{
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            background: rgb(34, 197, 94);
+            color: black;
+            cursor: pointer;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .btn:hover{
+            transform: scale(1.1);
+        }
+
+        section{
+            padding: 80px 50px;
+            text-align: center;
+        }
+
+        .cards{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card{
+            background: rgb(30, 41, 59);
+            padding: 20px;
+            width: 250px;
+            border-radius: 15px;
+            transition: 0.4s;
+        }
+
+        .card:hover{
+            transform: translateY(-10px) scale(1.05);
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(30px);}
+            to {opacity: 1; transform: translateY(0);}            
+        }
+
+        footer{
+            background: rbg(2, 6, 23);
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">M<span>W</span></div>
+        <div>Portfolio</div>
+    </nav>
+    <div class="hero">
+        <h1>I am <span>Musigire Wycliff</span></h1>
+        <p>Versatile in programming, media, Networking & Systems</p>
+        <button class="btn" onclick="scrollToSection()">View My Work</button>
+    </div>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am versatile developer who builds modern websites, Systems, and digital solutions</p>
+    </section>
+    <section>
+        <h2>My Skills</h2>
+        <div class="cards">
+            <div class="cards">Programming</div>
+            <div class="cards">Media</div>
+            <div class="cards">Networking</div>
+            <div class="cards">Systems</div>
+        </div>
+    </section>
+    <section id="projects">
+        <h2>projects</h2>
+        <div class="cards">
+            <div class="card">Portfolio website</div>
+            <div class="card">School System</div>
+            <div class="card">Business Website</div>
+        </div>
+    </section>
+    <section>
+        <h2>Contact</h2>
+        <p>Email: musigirewycliff2@gmail.com</p>
+        <p>phone: +256 743 163 722</p>
+    </section>
+    <footer>
+        <p> &copy 2026 Musigire Wycliff</p>
+    </footer>
+    <script>
+        function scrollToSection() {
+            document.getElementById("projects").scrollIntoView({behavior: "smooth"});
+        }
+    </script>
+</body>
+</html>
